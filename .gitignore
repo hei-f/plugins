@@ -33,3 +33,4 @@ build/
 
 # Logs
 *.log
+pstack/reports/readed/boring/
